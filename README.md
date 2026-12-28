@@ -44,3 +44,10 @@ Cisco Packet Tracer
 
 Thisara Abesekara
 
+## Development Log
+
+### December 28, 2026
+- Created the project repository.
+- Established the initial project documentaion.
+- Set up the local development enviroment using Github Desktop.
+
