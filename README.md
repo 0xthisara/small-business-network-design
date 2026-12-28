@@ -1,2 +1,46 @@
-# small-business-network-design
-Design and implementation of a small business network using Cisco Packet Tracer, VLANs, inter-VLAN routing, and network security configurations.
+# Small Business Network Design and Implementation
+
+## Project Overview
+
+This project focuses on designing and implementing a small business network using Cisco Packet Tracer.
+
+The objective is to develop a structured, secure and scalable network infrasturcture.
+
+## Technologies Used
+
+- Cisco Packet Tracer
+- Cisco Routers
+- Cisco Switches
+- VLANs
+- Inter-VLAN Routing
+- Network Security (ACLs)
+
+## Project Objectives
+
+- Design a small business network topology.
+- Configure routers and switches.
+- Implement VLAN segmentation.
+- Configure inter-VLAN communication.
+- Implement network security.
+- Test and verify network connectivity.
+
+## Project Progress
+
+- [x] Network topology design
+- [x] Physical device connections
+- [x] Initial router and switch configuration
+- [] VLAN configuration
+- [] Trunk configuration
+- [] Inter-VLAN routing
+- [] Access Control Lists
+- [] Connectivity testing
+- [] Final documentation
+
+## Tools
+
+Cisco Packet Tracer
+
+## Author
+
+Thisara Abesekara
+
