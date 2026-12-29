@@ -4,7 +4,7 @@
 
 This project focuses on designing and implementing a small business network using Cisco Packet Tracer.
 
-The objective is to develop a structured, secure and scalable network infrasturcture.
+The objective is to develop a structured, secure and scalable network infrastructure.
 
 ## Technologies Used
 
@@ -48,6 +48,6 @@ Thisara Abesekara
 
 ### December 28, 2026
 - Created the project repository.
-- Established the initial project documentaion.
+- Established the initial project documentation.
 - Set up the local development enviroment using Github Desktop.
 
