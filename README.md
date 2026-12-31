@@ -30,8 +30,8 @@ The objective is to develop a structured, secure and scalable network infrastruc
 - [x] Physical device connections
 - [x] Initial router and switch configuration
 - [X] VLAN configuration
-- [] Trunk configuration
-- [] Inter-VLAN routing
+- [X] Trunk configuration
+- [X] Inter-VLAN routing
 - [] Access Control Lists
 - [] Connectivity testing
 - [] Final documentation
