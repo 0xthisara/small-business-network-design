@@ -1,1 +1,47 @@
+# TechNova Network – Testing and Verification Log
 
+## 1. Project Information
+
+| Field | Details |
+|---|---|
+| Project | TechNova Small Business Network Design and Implementation |
+| Platform | Cisco Packet Tracer |
+| Router | Cisco 2911 |
+| Switches | Cisco 2960 |
+| Testing Status | In Progress |
+
+## 2. Connectivity Testing
+
+| Test ID | Test Description | Source | Destination | Expected Result | Actual Result | Status |
+|---|---|---|---|---|---|---|
+| T01 | Server connectivity | HR-PC1 | 192.168.40.10 | Successful ping | Successful | PASS |
+| T02 | DNS resolution | HR-PC1 | www.technova.local | Name resolves | Successful | PASS |
+| T03 | HTTP access | HR-PC1 | TechNova website | Website loads | Successful | PASS |
+| T04 | Same VLAN connectivity | HR-PC1 | HR-PC2 | Successful ping | Pending | NOT TESTED |
+| T05 | Inter-VLAN connectivity | HR-PC1 | IT-PC1 | Successful ping | Pending | NOT TESTED |
+| T06 | Inter-VLAN connectivity | HR-PC1 | FIN-PC1 | Successful ping | Pending | NOT TESTED |
+| T07 | Default gateway | HR-PC1 | 192.168.10.1 | Successful ping | Pending | NOT TESTED |
+
+## 3. Configuration Verification
+
+| Test ID | Verification | Command | Status |
+|---|---|---|---|
+| C01 | VLAN configuration | show vlan brief | NOT TESTED |
+| C02 | Trunk configuration | show interfaces trunk | NOT TESTED |
+| C03 | Router interfaces | show ip interface brief | NOT TESTED |
+| C04 | DHCP assignments | show ip dhcp binding | NOT TESTED |
+| C05 | Routing table | show ip route | NOT TESTED |
+
+## 4. Issues and Troubleshooting
+
+| Issue | Cause | Resolution |
+|---|---|---|
+| Native VLAN mismatch | Native VLAN differed between trunk endpoints | Configured VLAN 999 consistently |
+| DNS resolution failure | DHCP pools did not specify DNS server | Added DNS server to DHCP pools |
+
+## 5. Final Testing Summary
+
+- Total tests: Pending
+- Passed: Pending
+- Failed: Pending
+- Remaining: Pending
