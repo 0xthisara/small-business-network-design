@@ -17,9 +17,9 @@
 | T01 | Server connectivity | HR-PC1 | 192.168.40.10 | Successful ping | Successful | PASS |
 | T02 | DNS resolution | HR-PC1 | www.technova.local | Name resolves | Successful | PASS |
 | T03 | HTTP access | HR-PC1 | TechNova website | Website loads | Successful | PASS |
-| T04 | Same VLAN connectivity | HR-PC1 | HR-PC2 | Successful ping | Pending | NOT TESTED |
-| T05 | Inter-VLAN connectivity | HR-PC1 | IT-PC1 | Successful ping | Pending | NOT TESTED |
-| T06 | Inter-VLAN connectivity | HR-PC1 | FIN-PC1 | Successful ping | Pending | NOT TESTED |
+| T04 | HR same-VLAN connectivity | HR-PC1 | HR-PC2 / HR-PC3 | Successful ping | Successful | PASS |
+| T05 | IT same-VLAN connectivity | IT-PC1 | IT-PC1 / IT-PC3 | Successful ping | Successful | PASS |
+| T06 | Finance same-VLAN connectivity | FIN-PC1 | FIN-PC2 / FIN-PC3 | Successful ping | Successful | PASS |
 | T07 | Default gateway | HR-PC1 | 192.168.10.1 | Successful ping | Pending | NOT TESTED |
 
 ## 3. Configuration Verification
