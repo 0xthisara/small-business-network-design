@@ -32,11 +32,11 @@
 
 | Test ID | Verification | Command | Status |
 |---|---|---|---|
-| C01 | VLAN configuration | show vlan brief | NOT TESTED |
-| C02 | Trunk configuration | show interfaces trunk | NOT TESTED |
-| C03 | Router interfaces | show ip interface brief | NOT TESTED |
-| C04 | DHCP assignments | show ip dhcp binding | NOT TESTED |
-| C05 | Routing table | show ip route | NOT TESTED |
+| C01 | VLAN configuration | show vlan brief | PASS |
+| C02 | Trunk configuration | show interfaces trunk | PASS |
+| C03 | Router interfaces | show ip interface brief | PASS |
+| C04 | DHCP assignments | show ip dhcp binding | PASS |
+| C05 | Routing table | show ip route | PASS |
 
 ## 4. Issues and Troubleshooting
 
