@@ -38,14 +38,30 @@
 | C04 | DHCP assignments | show ip dhcp binding | PASS |
 | C05 | Routing table | show ip route | PASS |
 
-## 4. Issues and Troubleshooting
+## 4. Simulation and Packet Flow Analysis
+
+| Test ID | Test Description | Source | Destination | Expected Result | Actual Result | Status |
+|---|---|---|---|---|---|---|
+| S01 | ICMP packet simulation | HR-PC1 | IT-PC3 | Packet successfully reaches destination | Request and reply successfully observed | PASS |
+| S02 | Packet forwarding through router | SW1-MAIN | R1-TECHNOVA | Router receives and forwards traffic | Router successfully routed traffic between VLANs | PASS |
+
+### Simulation Observations
+
+- Observed ICMP Echo Request travelling from HR-PC1 to IT-PC3.
+- Observed packet forwarding through SW1-MAIN and R1-TECHNOVA.
+- Observed ICMP Echo Reply returning from IT-PC3 to HR-PC1.
+- Verified bidirectional inter-VLAN communication.
+- Confirmed the router performs Layer 3 routing between VLAN 10 and VLAN 20.
+
+
+## 5. Issues and Troubleshooting
 
 | Issue | Cause | Resolution |
 |---|---|---|
 | Native VLAN mismatch | Native VLAN differed between trunk endpoints | Configured VLAN 999 consistently |
 | DNS resolution failure | DHCP pools did not specify DNS server | Added DNS server to DHCP pools |
 
-## 5. Final Testing Summary
+## 6. Final Testing Summary
 
 - Total tests: Pending
 - Passed: Pending
