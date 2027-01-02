@@ -23,7 +23,9 @@
 | T07 | Inter-VLAN connectivity | HR-PC1 | IT-PC1 | Successful ping | Successful | PASS |
 | T08 | Inter-VLAN connectivity | HR-PC1 | FIN-PC1 | Successful ping | Successful | PASS |
 | T09 | Inter-VLAN connectivity | IT-PC1 | FIN-PC1 | Successful ping | Successful | PASS |
-| T10 | Default gateway | HR-PC1 | 192.168.10.1 | Successful ping | Pending | NOT TESTED |
+| T10 | Default gateway connectivity | HR-PC1 | 192.168.10.1 | Successful ping | Successful | PASS |
+| T11 | Default gateway connectivity | IT-PC1 | 192.168.20.1 | Successful ping | Successful | PASS |
+| T12 | Default gateway connectivity | FIN-PC1 | 192.168.30.1 | Successful ping | Successful | PASS |
 
 ## 3. Configuration Verification
 
