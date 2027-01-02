@@ -26,6 +26,7 @@
 | T10 | Default gateway connectivity | HR-PC1 | 192.168.10.1 | Successful ping | Successful | PASS |
 | T11 | Default gateway connectivity | IT-PC1 | 192.168.20.1 | Successful ping | Successful | PASS |
 | T12 | Default gateway connectivity | FIN-PC1 | 192.168.30.1 | Successful ping | Successful | PASS |
+| T13 | Default gateway connectivity | SRV-MAIN | 192.168.40.1 | Successful ping | Successful | PASS |
 
 ## 3. Configuration Verification
 
