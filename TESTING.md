@@ -53,15 +53,48 @@
 - Verified bidirectional inter-VLAN communication.
 - Confirmed the router performs Layer 3 routing between VLAN 10 and VLAN 20.
 
+## 5. Network Security, ACL Verification and ACL Security Testing
 
-## 5. Issues and Troubleshooting
+### Security Policy
+
+| Source Network | Destination Network | Expected Result |
+|---|---|---|
+| HR (VLAN 10) | IT (VLAN 20) | Blocked |
+| HR (VLAN 10) | Finance (VLAN 30) | Blocked |
+| HR (VLAN 10) | Server (VLAN 40) | Allowed |
+| IT (VLAN 20) | Finance (VLAN 30) | Allowed |
+
+### Test Results
+
+| Test ID | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| ACL-01 | HR-PC1 to IT-PC1 | Blocked | Destination unreachable | PASS |
+| ACL-02 | HR-PC1 to FIN-PC1 | Blocked | Destination unreachable | PASS |
+| ACL-03 | HR-PC1 to SRV-MAIN | Successful communication | 4 successful replies | PASS |
+| ACL-04 | IT-PC1 to FIN-PC1 | Successful communication | 3 successful replies | PASS |
+
+### ACL Verification
+
+Command executed:
+
+`show access-lists`
+
+| ACL Rule | Match Count |
+|---|---:|
+| HR to IT – Deny | 8 |
+| HR to Finance – Deny | 8 |
+| HR to Any – Permit | 4 |
+
+**Result:** Extended named ACL `HR-RESTRICTIONS` successfully restricts HR network access to the IT and Finance VLANs while permitting access to the server.
+
+## 6. Issues and Troubleshooting
 
 | Issue | Cause | Resolution |
 |---|---|---|
 | Native VLAN mismatch | Native VLAN differed between trunk endpoints | Configured VLAN 999 consistently |
 | DNS resolution failure | DHCP pools did not specify DNS server | Added DNS server to DHCP pools |
 
-## 6. Final Testing Summary
+## 7. Final Testing Summary
 
 - Total tests: Pending
 - Passed: Pending
